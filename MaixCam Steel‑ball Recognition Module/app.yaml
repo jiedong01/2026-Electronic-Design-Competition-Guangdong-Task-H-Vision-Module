@@ -1,0 +1,14 @@
+id: h_demo_hybrid_mspm0
+name: Hybrid Ball Tracker
+name[zh]: 混合钢珠跟踪
+version: 1.0.0
+icon: ""
+author: H_DEMO
+desc: Low-latency hybrid ball tracking with MSPM0 UART output
+desc[zh]: 低延时混合钢珠跟踪与 MSPM0 串口坐标输出
+files:
+  - main.py
+  - ball_position.py
+  - hybrid_tracker.py
+  - README.md
+  - models

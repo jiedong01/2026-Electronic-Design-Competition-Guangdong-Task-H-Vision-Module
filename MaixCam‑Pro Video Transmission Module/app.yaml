@@ -1,0 +1,8 @@
+id: a
+name: 192.168.95.1
+version: 1.0.0
+author: '1'
+icon: app.png
+desc: '1'
+files:
+  - webrtp.py
